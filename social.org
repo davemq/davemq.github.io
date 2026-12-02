@@ -4,6 +4,12 @@
 #+AVATAR: https://example.com/avatar.jpg
 #+LINK: https://your-website.com
 
+#+FOLLOW: zeeshanlakhani https://zee.town/social.org
+#+FOLLOW: andros https://host.org-social.org/andros/social.org
+#+FOLLOW: Nebucatnetzer https://zweili.ch/org-social/social.org
+#+FOLLOW: ArneBab https://www.draketo.de/social.org
+#+FOLLOW: eludom https://codeberg.org/eludom/org-social/raw/branch/main/social.org
+#+FOLLOW: sachac https://sachachua.com/social.org
 * Posts
 ** 2026-12-02T16:26:50-0600
 :PROPERTIES:
