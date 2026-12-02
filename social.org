@@ -1,0 +1,15 @@
+#+TITLE: My Social Feed
+#+NICK: davemq
+#+DESCRIPTION: I like UNIX/Linux, C, Python, trail running, bicycling, and hiking.
+#+AVATAR: https://example.com/avatar.jpg
+#+LINK: https://your-website.com
+
+* Posts
+** 2026-12-02T16:26:50-0600
+:PROPERTIES:
+:TAGS: 
+:CLIENT: org-social.el
+:MOOD: 
+:END:
+
+Hello Org Social!
