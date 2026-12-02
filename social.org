@@ -10,6 +10,13 @@
 #+FOLLOW: ArneBab https://www.draketo.de/social.org
 #+FOLLOW: eludom https://codeberg.org/eludom/org-social/raw/branch/main/social.org
 #+FOLLOW: sachac https://sachachua.com/social.org
+
+#+GROUP: Elisp https://relay.org-social.org
+#+GROUP: Emacs https://relay.org-social.org
+#+GROUP: Org Mode https://relay.org-social.org
+#+GROUP: Org Social https://relay.org-social.org
+#+GROUP: Python https://relay.org-social.org
+
 * Posts
 ** 2026-12-02T16:26:50-0600
 :PROPERTIES:
